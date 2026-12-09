@@ -1,0 +1,12 @@
+Use Python 3.11 and run the commands from the repository root.
+
+python -m venv .venv
+
+Activate in Windows PowerShell:
+.venv\Scripts\Activate.ps1
+
+Activate on macOS or Linux:
+source .venv/bin/activate
+
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
